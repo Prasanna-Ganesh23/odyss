@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f3f3f3;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:white;
+    width:350px;
+    padding:30px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+    text-align:center;
+    font-size:32px;
+    font-weight:bold;
+    color:#232F3E;
+    margin-bottom:20px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:bold;
+    font-size:14px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #999;
+    border-radius:4px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#007185;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#FFD814;
+    border:none;
+    border-radius:20px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#f7ca00;
+}
+
+p{
+    font-size:12px;
+    margin-top:15px;
+}
+
+a{
+    text-decoration:none;
+    color:#0066c0;
+}
+
+.create{
+    margin-top:20px;
+    text-align:center;
+}
+
+.create button{
+    background:#fff;
+    border:1px solid #aaa;
+}
+
+.create button:hover{
+    background:#f2f2f2;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="logo">MyShop</div>
+
+<h2>Sign in</h2>
+
+<form>
+
+<label>Email or Mobile Number</label>
+<input type="text" placeholder="Enter email or mobile" required>
+
+<label>Password</label>
+<input type="password" placeholder="Enter password" required>
+
+<button type="submit">Sign In</button>
+
+<p>
+By continuing, you agree to our
+<a href="#">Terms of Use</a> and
+<a href="#">Privacy Policy</a>.
+</p>
+
+</form>
+
+<div class="create">
+<p>New to MyShop?</p>
+<button>Create your account</button>
+</div>
+
+</div>
+
+</body>
+</html>
